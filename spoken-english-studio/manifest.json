@@ -1,0 +1,26 @@
+{
+  "name": "全能英语口语工作室 · 3700词句库",
+  "short_name": "口语工作室",
+  "description": "1000高频口语句 + 200万能句式 + 250地道俚语 + 250口语词组 + 2000老友记全十季口语，支持男女双音切换、3D闪卡、随堂测验、听写默写与离线学习。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#f3f6fb",
+  "background_color": "#f3f6fb",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
